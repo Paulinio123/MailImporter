@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyVersion>2021.07.26.1521</AssemblyVersion>
+    <FileVersion>2021.07.26.1521</FileVersion>
+    <Version>2021.07.26.1521</Version>
+    <Copyright>Copyright © 2021 KC Nederland B.V.</Copyright>
+    <Company>KC Nederland B.V.</Company>
+    <Configurations>Debug;Release;Publish</Configurations>
+    <!-- Suppress nullable reference type warnings -->
+    <NoWarn>$(NoWarn);CS8632;CS8602</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GIP.Core.Repositories\GIP.Core.Repositories.csproj" />
+    <ProjectReference Include="..\GIP.Core.ViewModels\GIP.Core.ViewModels.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
+    <PackageReference Include="Google.Apis.Gmail.v1" Version="1.73.0.4029" />
+    <PackageReference Include="MailKit" Version="4.15.1" />
+    <PackageReference Include="Otp.NET" Version="1.4.1" />
+    <PackageReference Include="PDFsharp" Version="6.2.4" />
+  </ItemGroup>
+
+</Project>

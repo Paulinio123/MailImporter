@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AspNetCoreHostingModel>InProcess</AspNetCoreHostingModel>
+    <Configurations>Debug;Release;Publish</Configurations>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);1591;CS8632</NoWarn>
+    <AssemblyVersion>2021.07.26.1521</AssemblyVersion>
+    <FileVersion>2021.07.26.1521</FileVersion>
+    <Company>KC Nederland B.V.</Company>
+    <Copyright>Copyright © 2021 KC Nederland B.V.</Copyright>
+    <Version>2021.07.26.1521</Version>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.1.1" />
+    <PackageReference Include="Certes" Version="3.0.4" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.3" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.3" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.3">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Proxies" Version="10.0.3" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.3" />
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="10.0.2" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Glyder.Common\Glyder.Common\Glyder.Common\Glyder.Common.csproj" />
+    <ProjectReference Include="..\..\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\Glyder.RobotAPIConnector.Core.csproj" />
+    <ProjectReference Include="..\GIP.Core.DataAccess\GIP.Core.DataAccess.csproj" />
+    <ProjectReference Include="..\GIP.Core.Logger\GIP.Core.Logger.csproj" />
+    <ProjectReference Include="..\GIP.Core.Repositories\GIP.Core.Repositories.csproj" />
+    <ProjectReference Include="..\GIP.Core.Services\GIP.Core.Services.csproj" />
+    <ProjectReference Include="..\GIP.Models\GIP.Core.DataModels.csproj" />
+  </ItemGroup>
+
+  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+    <Exec Command="if $(ConfigurationName) == Publish rd /S /Q &quot;C:\Builds\Glyder.Robot.StateService.WebAPI&quot;&#xD;&#xA;if $(ConfigurationName) == Publish xcopy &quot;$(TargetDir)&quot; &quot;C:\Builds\Glyder.Robot.StateService.WebAPI&quot; /e/h/c/i&#xD;&#xA;if $(ConfigurationName) == Publish del /Q &quot;C:\Builds\Glyder.Robot.StateService.WebAPI\*.vshost.*&quot;" />
+  </Target>
+
+</Project>

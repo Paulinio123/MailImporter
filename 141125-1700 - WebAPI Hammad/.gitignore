@@ -1,0 +1,10 @@
+# Visual Studio cache/options directory
+.vs/
+
+# Local / CI build scratch (copies of appsettings and binaries)
+.tmpbuild/
+
+# User-uploaded attachments (should not be in version control)
+**/Attachments/
+**/GmailAttachments/
+**/ImapAttachments/

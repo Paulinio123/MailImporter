@@ -1,0 +1,17 @@
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\bin\Release\net8.0-windows\dbconfig.xml
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\bin\Release\net8.0-windows\Glyder.RobotAPIConnector.Core.deps.json
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\bin\Release\net8.0-windows\Glyder.RobotAPIConnector.Core.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\bin\Release\net8.0-windows\Glyder.RobotAPIConnector.Core.pdb
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\bin\Release\net8.0-windows\Glyder.Common.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\bin\Release\net8.0-windows\Glyder.Common.pdb
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net8.0-windows\Glyder.RobotAPIConnector.Core.csproj.AssemblyReference.cache
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net8.0-windows\Glyder.RobotAPIConnector.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net8.0-windows\Glyder.RobotAPIConnector.Core.AssemblyInfoInputs.cache
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net8.0-windows\Glyder.RobotAPIConnector.Core.AssemblyInfo.cs
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net8.0-windows\Glyder.RobotAPIConnector.Core.csproj.CoreCompileInputs.cache
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net8.0-windows\Glyder.R.F12A784F.Up2Date
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net8.0-windows\Glyder.RobotAPIConnector.Core.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net8.0-windows\refint\Glyder.RobotAPIConnector.Core.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net8.0-windows\Glyder.RobotAPIConnector.Core.pdb
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net8.0-windows\ref\Glyder.RobotAPIConnector.Core.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net8.0-windows\Glyder.RobotAPIConnector.Core.sourcelink.json

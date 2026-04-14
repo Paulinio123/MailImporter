@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Glyder.RobotAPIConnector</RootNamespace>
+    <AssemblyName>Glyder.RobotAPIConnector</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <NoWarn>$(NoWarn);CA1416;CS8618;CS1030;CS8625;CS8603;SYSLIB0014;CS0618;SYSLIB0057;CS8602;CS8604;CS8600</NoWarn>
+  </PropertyGroup>
+
+  <!-- Package References -->
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="RestSharp" Version="114.0.0" />
+  </ItemGroup>
+
+  <!-- Content Files -->
+  <ItemGroup>
+    <None Update="test.services.almere.nl.pfx">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <!-- Project References -->
+  <ItemGroup>
+    <ProjectReference Include="..\..\Glyder.Common\Glyder.Common\Glyder.Common\Glyder.Common.csproj" />
+  </ItemGroup>
+</Project>

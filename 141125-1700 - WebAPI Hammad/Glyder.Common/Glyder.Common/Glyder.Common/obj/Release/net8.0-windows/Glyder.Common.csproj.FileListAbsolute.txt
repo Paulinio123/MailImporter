@@ -1,0 +1,14 @@
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Release\net8.0-windows\dbconfig.xml
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Release\net8.0-windows\Glyder.Common.deps.json
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Release\net8.0-windows\Glyder.Common.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Release\net8.0-windows\Glyder.Common.pdb
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net8.0-windows\Glyder.Common.csproj.AssemblyReference.cache
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net8.0-windows\Glyder.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net8.0-windows\Glyder.Common.AssemblyInfoInputs.cache
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net8.0-windows\Glyder.Common.AssemblyInfo.cs
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net8.0-windows\Glyder.Common.csproj.CoreCompileInputs.cache
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net8.0-windows\Glyder.Common.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net8.0-windows\refint\Glyder.Common.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net8.0-windows\Glyder.Common.pdb
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net8.0-windows\ref\Glyder.Common.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net8.0-windows\Glyder.Common.sourcelink.json

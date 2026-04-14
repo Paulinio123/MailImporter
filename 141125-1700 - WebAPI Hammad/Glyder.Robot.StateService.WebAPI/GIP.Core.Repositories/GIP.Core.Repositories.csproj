@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyVersion>2021.07.26.1521</AssemblyVersion>
+    <FileVersion>2021.07.26.1521</FileVersion>
+    <Version>2021.07.26.1521</Version>
+    <Copyright>Copyright © 2021 KC Nederland B.V.</Copyright>
+    <Company>KC Nederland B.V.</Company>
+    <Configurations>Debug;Release;Publish</Configurations>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GIP.Core.DataAccess\GIP.Core.DataAccess.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.3" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.4" />
+  </ItemGroup>
+
+</Project>

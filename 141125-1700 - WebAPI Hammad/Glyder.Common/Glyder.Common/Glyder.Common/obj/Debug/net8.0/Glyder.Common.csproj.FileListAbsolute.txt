@@ -1,0 +1,28 @@
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.csproj.AssemblyReference.cache
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.csproj.CoreCompileInputs.cache
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Debug\net8.0\dbconfig.xml
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Debug\net8.0\Glyder.Common.deps.json
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Debug\net8.0\Glyder.Common.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Debug\net8.0\Glyder.Common.pdb
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.AssemblyInfoInputs.cache
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.AssemblyInfo.cs
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.sourcelink.json
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\refint\Glyder.Common.dll
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.pdb
+D:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\ref\Glyder.Common.dll
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\bin\Debug\net8.0\dbconfig.xml
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\bin\Debug\net8.0\Glyder.Common.deps.json
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\bin\Debug\net8.0\Glyder.Common.dll
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\bin\Debug\net8.0\Glyder.Common.pdb
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.csproj.AssemblyReference.cache
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.AssemblyInfoInputs.cache
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.AssemblyInfo.cs
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.csproj.CoreCompileInputs.cache
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.sourcelink.json
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.dll
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\refint\Glyder.Common.dll
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\Glyder.Common.pdb
+C:\Users\SMI\Documents\scansys\scansys_oldbackend\Glyder.Common\Glyder.Common\Glyder.Common\obj\Debug\net8.0\ref\Glyder.Common.dll

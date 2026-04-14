@@ -1,0 +1,17 @@
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\bin\Debug\dbconfig.xml
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\bin\Debug\test.services.almere.nl.pfx
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\bin\Debug\Glyder.RobotAPIConnector.dll.config
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\bin\Debug\Glyder.RobotAPIConnector.deps.json
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\bin\Debug\Glyder.RobotAPIConnector.dll
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\bin\Debug\Glyder.RobotAPIConnector.pdb
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\bin\Debug\Glyder.Common.dll
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\bin\Debug\Glyder.Common.pdb
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\obj\Debug\Glyder.RobotAPIConnector.csproj.AssemblyReference.cache
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\obj\Debug\Glyder.RobotAPIConnector.GeneratedMSBuildEditorConfig.editorconfig
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\obj\Debug\Glyder.RobotAPIConnector.csproj.CoreCompileInputs.cache
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\obj\Debug\Glyder.RobotAPIConnector.sourcelink.json
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\obj\Debug\Glyder.R.59352E32.Up2Date
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\obj\Debug\Glyder.RobotAPIConnector.dll
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\obj\Debug\refint\Glyder.RobotAPIConnector.dll
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\obj\Debug\Glyder.RobotAPIConnector.pdb
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector\obj\Debug\ref\Glyder.RobotAPIConnector.dll

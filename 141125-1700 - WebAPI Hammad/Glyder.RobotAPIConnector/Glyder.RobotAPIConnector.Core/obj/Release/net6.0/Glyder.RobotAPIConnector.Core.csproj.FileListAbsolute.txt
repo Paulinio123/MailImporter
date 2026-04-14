@@ -1,0 +1,16 @@
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\bin\Release\net6.0\Glyder.RobotAPIConnector.Core.deps.json
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\bin\Release\net6.0\Glyder.RobotAPIConnector.Core.dll
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\bin\Release\net6.0\Glyder.RobotAPIConnector.Core.pdb
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\bin\Release\net6.0\Glyder.Common.Core6.dll
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\bin\Release\net6.0\Glyder.Common.Core6.pdb
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net6.0\Glyder.RobotAPIConnector.Core.csproj.AssemblyReference.cache
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net6.0\Glyder.RobotAPIConnector.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net6.0\Glyder.RobotAPIConnector.Core.AssemblyInfoInputs.cache
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net6.0\Glyder.RobotAPIConnector.Core.AssemblyInfo.cs
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net6.0\Glyder.RobotAPIConnector.Core.csproj.CoreCompileInputs.cache
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net6.0\Glyder.RobotAPIConnector.Core.sourcelink.json
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net6.0\Glyder.R.F12A784F.Up2Date
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net6.0\Glyder.RobotAPIConnector.Core.dll
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net6.0\refint\Glyder.RobotAPIConnector.Core.dll
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net6.0\Glyder.RobotAPIConnector.Core.pdb
+C:\Development\Glyder.RobotAPIConnector\Glyder.RobotAPIConnector.Core\obj\Release\net6.0\ref\Glyder.RobotAPIConnector.Core.dll

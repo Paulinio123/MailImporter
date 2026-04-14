@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<DatabaseConfiguration>
+  <Glyder>
+    <ConnectionStringFormat>Data Source={SQLSERVER};Initial Catalog={DATABASE};User ID={USERID};Password={PASSWORD}</ConnectionStringFormat>
+    <SqlServer>.\SQLEXPRESS</SqlServer>
+    <UserID></UserID>
+    <Password></Password>
+  </Glyder>
+  <ImageCapture>
+    <ConnectionStringFormat>Data Source={SQLSERVER};Initial Catalog={DATABASE};User ID={USERID};Password={PASSWORD}</ConnectionStringFormat>
+    <IniFolder></IniFolder>
+    <GlobalIniFile></GlobalIniFile>
+  </ImageCapture>
+</DatabaseConfiguration>

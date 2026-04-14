@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+
+    <IsPackable>false</IsPackable>
+
+    <Version>2021.07.26.1521</Version>
+
+    <Copyright>Copyright © 2021 KC Nederland B.V.</Copyright>
+
+    <Company>KC Nederland B.V.</Company>
+
+    <Configurations>Debug;Release;Publish</Configurations>
+
+    <AssemblyVersion>2021.07.26.1521</AssemblyVersion>
+
+    <FileVersion>2021.07.26.1521</FileVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.3.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GIP.Core.Repositories\GIP.Core.Repositories.csproj" />
+  </ItemGroup>
+
+</Project>

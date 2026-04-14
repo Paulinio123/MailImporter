@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net10.0-windows</TargetFrameworks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>dotnet-Glyder.RobotAPIConnector.Core-ff3b7453-f6da-4d38-a83b-b742ca5009ef</UserSecretsId>
+    <RootNamespace>Glyder.RobotAPIConnector.Core</RootNamespace>
+    <AssemblyName>$(MSBuildProjectName)</AssemblyName>
+    <Company>KC Nederland B.V.</Company>
+    <Copyright>(C) 2023 KC Nederland B.V.</Copyright>
+    <!--<Description>...</Description>-->
+    <Product>Glyder.RobotAPIConnector.Core</Product>
+    <!--<AssemblyTitle>...</AssemblyTitle>-->
+    <Version>2023.6.5.0925</Version>
+    <SignAssembly>False</SignAssembly>
+    <ProduceReferenceAssembly>True</ProduceReferenceAssembly>
+    <!-- Suppress nullable reference type warnings and platform-specific warnings -->
+    <NoWarn>$(NoWarn);CS8618;CS8600;CS8601;CS8602;CS8603;CS8604;CS8625;CA1416</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="RestSharp" Version="114.0.0" />
+    <PackageReference Include="System.Diagnostics.EventLog" Version="10.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Glyder.Common\Glyder.Common\Glyder.Common\Glyder.Common.csproj" />
+  </ItemGroup>
+
+</Project>

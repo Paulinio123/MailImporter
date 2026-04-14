@@ -1,0 +1,6 @@
+C:\Development\Glyder.Common\Glyder.Common\Glyder.Common\bin\Publish\Glyder.Common.dll
+C:\Development\Glyder.Common\Glyder.Common\Glyder.Common\bin\Publish\Glyder.Common.pdb
+C:\Development\Glyder.Common\Glyder.Common\Glyder.Common\obj\Publish\Glyder.Common.csproj.CoreCompileInputs.cache
+C:\Development\Glyder.Common\Glyder.Common\Glyder.Common\obj\Publish\Glyder.Common.dll
+C:\Development\Glyder.Common\Glyder.Common\Glyder.Common\obj\Publish\Glyder.Common.pdb
+C:\Development\Glyder.Common\Glyder.Common\Glyder.Common\obj\Publish\Glyder.Common.csproj.AssemblyReference.cache

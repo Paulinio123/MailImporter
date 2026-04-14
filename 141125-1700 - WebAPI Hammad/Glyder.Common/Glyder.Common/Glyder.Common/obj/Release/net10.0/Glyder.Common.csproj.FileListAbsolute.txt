@@ -1,0 +1,14 @@
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Release\net10.0\dbconfig.xml
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Release\net10.0\Glyder.Common.deps.json
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Release\net10.0\Glyder.Common.dll
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\bin\Release\net10.0\Glyder.Common.pdb
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net10.0\Glyder.Common.csproj.AssemblyReference.cache
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net10.0\Glyder.Common.GeneratedMSBuildEditorConfig.editorconfig
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net10.0\Glyder.Common.AssemblyInfoInputs.cache
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net10.0\Glyder.Common.AssemblyInfo.cs
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net10.0\Glyder.Common.csproj.CoreCompileInputs.cache
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net10.0\Glyder.Common.sourcelink.json
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net10.0\Glyder.Common.dll
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net10.0\refint\Glyder.Common.dll
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net10.0\Glyder.Common.pdb
+d:\Office Work\Scansys\141125-1700 - WebAPI Hammad\Glyder.Common\Glyder.Common\Glyder.Common\obj\Release\net10.0\ref\Glyder.Common.dll

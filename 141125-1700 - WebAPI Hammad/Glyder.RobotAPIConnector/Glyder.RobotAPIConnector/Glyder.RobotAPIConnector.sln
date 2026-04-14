@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Glyder.RobotAPIConnector", "Glyder.RobotAPIConnector.csproj", "{F9F7337A-15F9-4EB1-B5F6-2033A762629B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Glyder.RobotAPIConnectorForm", "..\Glyder.RobotAPIConnectorForm\Glyder.RobotAPIConnectorForm.csproj", "{AF0E9A86-107E-435B-AE30-F0A169793873}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Glyder.Common", "..\..\Glyder.Common\Glyder.Common\Glyder.Common\Glyder.Common.csproj", "{F6898FB9-B676-4D9A-8BCD-A0616753855D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Glyder.RobotAPIConnector.Core", "..\Glyder.RobotAPIConnector.Core\Glyder.RobotAPIConnector.Core.csproj", "{D8C9E1A2-4F3B-5C6D-9E8F-2A1B3C4D5E6F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9F7337A-15F9-4EB1-B5F6-2033A762629B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9F7337A-15F9-4EB1-B5F6-2033A762629B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9F7337A-15F9-4EB1-B5F6-2033A762629B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9F7337A-15F9-4EB1-B5F6-2033A762629B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF0E9A86-107E-435B-AE30-F0A169793873}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF0E9A86-107E-435B-AE30-F0A169793873}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF0E9A86-107E-435B-AE30-F0A169793873}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF0E9A86-107E-435B-AE30-F0A169793873}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F6898FB9-B676-4D9A-8BCD-A0616753855D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F6898FB9-B676-4D9A-8BCD-A0616753855D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F6898FB9-B676-4D9A-8BCD-A0616753855D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F6898FB9-B676-4D9A-8BCD-A0616753855D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8C9E1A2-4F3B-5C6D-9E8F-2A1B3C4D5E6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8C9E1A2-4F3B-5C6D-9E8F-2A1B3C4D5E6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8C9E1A2-4F3B-5C6D-9E8F-2A1B3C4D5E6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8C9E1A2-4F3B-5C6D-9E8F-2A1B3C4D5E6F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {246B7F25-9052-45FA-BE6A-FB261AFB0A68}
+	EndGlobalSection
+EndGlobal
