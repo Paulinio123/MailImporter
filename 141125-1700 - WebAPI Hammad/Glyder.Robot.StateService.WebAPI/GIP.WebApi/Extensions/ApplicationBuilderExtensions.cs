@@ -73,6 +73,17 @@ public static class ApplicationBuilderExtensions
             RequestPath = "/GmailAttachments"
         });
 
+        // Static Files - Serve IMAP-ingested attachments (ImapAttachments\{mailbox}\file on disk → /ImapAttachments/{mailbox}/file)
+        var imapAttachmentsPath = Path.Combine(Directory.GetCurrentDirectory(), "ImapAttachments");
+        if (!Directory.Exists(imapAttachmentsPath))
+            Directory.CreateDirectory(imapAttachmentsPath);
+
+        app.UseStaticFiles(new StaticFileOptions
+        {
+            FileProvider = new PhysicalFileProvider(imapAttachmentsPath),
+            RequestPath = "/ImapAttachments"
+        });
+
         // HTTPS Redirection
         app.UseHttpsRedirection();
 
